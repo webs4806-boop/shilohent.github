@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shiloh Entertainment</title>
+
+<meta name="description" content="Cyber services, houses, media services and phone accessories in Bamburi Mwisho Mombasa">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{box-sizing:border-box}
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f1f5f9;
+color:#1e293b;
+scroll-behavior:smooth;
+}
+
+/* TOP BAR */
+
+.topbar{
+background:#e2e8f0;
+padding:8px 20px;
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+font-size:14px;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 25px;
+background:white;
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+position:relative;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-weight:bold;
+font-size:22px;
+color:#0284c7;
+}
+
+.menu{
+display:flex;
+gap:18px;
+}
+
+.menu a{
+text-decoration:none;
+color:#1e293b;
+font-weight:500;
+}
+
+.menu a:hover{
+color:#0284c7;
+}
+
+.menu-btn{
+display:none;
+font-size:22px;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+height:420px;
+position:relative;
+overflow:hidden;
+}
+
+.slide{
+position:absolute;
+width:100%;
+height:100%;
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+opacity:0;
+transition:opacity 1s;
+}
+
+.slide.active{opacity:1}
+
+.hero-box{
+background:rgba(0,0,0,.55);
+padding:35px;
+color:white;
+border-radius:10px;
+text-align:center;
+}
+
+.hero-box h1{
+margin-top:0;
+}
+
+.hero-btn{
+background:#0284c7;
+padding:12px 22px;
+color:white;
+border-radius:6px;
+text-decoration:none;
+}
+
+/* SECTIONS */
+
+.section{
+padding:70px 25px;
+max-width:1100px;
+margin:auto;
+}
+
+.section h2{
+text-align:center;
+margin-bottom:40px;
+}
+
+/* GRID */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:25px;
+}
+
+/* CARDS */
+
+.card{
+background:white;
+border-radius:10px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+padding:18px;
+text-align:center;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+.card img{
+width:100%;
+border-radius:8px;
+}
+
+.card i{
+font-size:40px;
+color:#0284c7;
+margin-bottom:10px;
+}
+
+/* BUTTON */
+
+.btn{
+display:inline-block;
+background:#0284c7;
+color:white;
+padding:10px 18px;
+border-radius:6px;
+text-decoration:none;
+margin-top:10px;
+}
+
+.whatsapp{background:#25D366}
+
+.price{
+color:#16a34a;
+font-weight:bold;
+}
+
+/* ABOUT */
+
+.about{
+text-align:center;
+max-width:700px;
+margin:auto;
+line-height:1.6;
+}
+
+/* SEARCH */
+
+.search{
+text-align:center;
+margin-bottom:25px;
+}
+
+.search input{
+padding:10px;
+border-radius:6px;
+border:1px solid #ccc;
+width:250px;
+}
+
+/* CONTACT FORM */
+
+form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+form input, form textarea{
+padding:10px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+form button{
+background:#0284c7;
+color:white;
+border:none;
+padding:10px;
+border-radius:6px;
+cursor:pointer;
+}
+
+/* MAP */
+
+.map{
+margin-top:30px;
+}
+
+.map iframe{
+width:100%;
+height:300px;
+border:none;
+}
+
+/* FOOTER */
+
+footer{
+background:#020617;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+.social i{
+margin:10px;
+font-size:20px;
+cursor:pointer;
+}
+
+/* FLOAT WHATSAPP */
+
+.float{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:50%;
+font-size:22px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.menu{
+display:none;
+flex-direction:column;
+background:white;
+position:absolute;
+top:70px;
+right:20px;
+padding:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.menu.show{display:flex}
+
+.menu-btn{display:block}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+<span>📍 Bamburi Mwisho • Mombasa</span>
+<span>📞 0710717753</span>
+</div>
+
+<!-- NAVBAR -->
+
+<header class="navbar">
+
+<div class="logo">
+
+<svg width="32" height="32" viewBox="0 0 100 100" fill="#0284c7">
+<circle cx="50" cy="50" r="45"/>
+<text x="50%" y="55%" text-anchor="middle" fill="white" font-size="40">S</text>
+</svg>
+
+Shiloh Entertainment
+
+</div>
+
+<div class="menu-btn">
+<i class="fa fa-bars"></i>
+</div>
+
+<nav class="menu">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#cyber">Cyber</a>
+<a href="#homes">Homes</a>
+<a href="#media">Media</a>
+<a href="#accessories">Accessories</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d')">
+<div class="hero-box">
+<h1>Welcome To Shiloh Entertainment</h1>
+<p>Cyber Services • Houses • Media • Accessories</p>
+<a class="hero-btn" href="#contact">Contact Us</a>
+</div>
+</div>
+
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab')"></div>
+
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32')"></div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+
+<h2>About Us</h2>
+
+<p class="about">
+Shiloh Entertainment is located in Bamburi Mwisho, Mombasa.  
+We provide cyber services, house listings, media shooting for events,
+and quality phone accessories for the community.
+</p>
+
+</section>
+
+<!-- CYBER -->
+
+<section class="section" id="cyber">
+
+<h2>Cyber Services</h2>
+
+<div class="grid">
+
+<div class="card"><i class="fa fa-print"></i><h3>Printing</h3><p>KES 10</p></div>
+<div class="card"><i class="fa fa-copy"></i><h3>Photocopy</h3><p>KES 5</p></div>
+<div class="card"><i class="fa fa-passport"></i><h3>Passport Application</h3></div>
+<div class="card"><i class="fa fa-car"></i><h3>NTSA Services</h3></div>
+
+</div>
+
+</section>
+
+<!-- HOMES -->
+
+<section class="section" id="homes">
+
+<h2>Shiloh Homes</h2>
+
+<div class="search">
+<input type="text" id="houseSearch" placeholder="Search house...">
+</div>
+
+<div class="grid" id="houseList">
+
+<div class="card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1560185127-6ed189bf02f4">
+<h3>Bedsitter</h3>
+<p class="price">KES 6500</p>
+<p>Bamburi Mwisho</p>
+<a class="btn whatsapp" href="https://wa.me/254710717753">Inquire</a>
+</div>
+
+<div class="card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688">
+<h3>1 Bedroom</h3>
+<p class="price">KES 9000</p>
+<p>Near main road</p>
+<a class="btn whatsapp" href="https://wa.me/254710717753">Inquire</a>
+</div>
+
+</div>
+
+</section>
+
+<!-- MEDIA -->
+
+<section class="section" id="media">
+
+<h2>Media Shooting Services</h2>
+
+<div class="grid">
+
+<div class="card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc">
+<h3>Wedding Coverage</h3>
+</div>
+
+<div class="card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30">
+<h3>Birthday Shooting</h3>
+</div>
+
+<div class="card">
+<img loading="lazy" src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622">
+<h3>Event Coverage</h3>
+</div>
+
+</div>
+
+</section>
+
+<!-- ACCESSORIES -->
+
+<section class="section" id="accessories">
+
+<h2>Phone Accessories</h2>
+
+<div class="grid">
+
+<div class="card">
+<i class="fa fa-plug"></i>
+<h3>Fast Charger</h3>
+<p class="price">KES 350</p>
+</div>
+
+<div class="card">
+<i class="fa fa-headphones"></i>
+<h3>Earphones</h3>
+<p class="price">KES 200</p>
+</div>
+
+<div class="card">
+<i class="fa fa-usb"></i>
+<h3>USB Cable</h3>
+<p class="price">KES 150</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="section" id="contact">
+
+<h2>Contact Us</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Email">
+<textarea placeholder="Message"></textarea>
+<button type="submit">Send Message</button>
+
+</form>
+
+<div class="map">
+
+<iframe src="https://maps.google.com/maps?q=bamburi%20mombasa&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Shiloh Entertainment</p>
+
+<div class="social">
+<i class="fab fa-facebook"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-tiktok"></i>
+</div>
+
+</footer>
+
+<a class="float" href="https://wa.me/254710717753">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+
+/* MOBILE MENU */
+
+const menuBtn=document.querySelector(".menu-btn")
+const menu=document.querySelector(".menu")
+
+menuBtn.onclick=()=>menu.classList.toggle("show")
+
+/* HERO SLIDER */
+
+let slides=document.querySelectorAll(".slide")
+let index=0
+
+setInterval(()=>{
+
+slides.forEach(s=>s.classList.remove("active"))
+
+index=(index+1)%slides.length
+
+slides[index].classList.add("active")
+
+},5000)
+
+/* HOUSE SEARCH */
+
+document.getElementById("houseSearch").addEventListener("keyup",function(){
+
+let filter=this.value.toLowerCase()
+
+document.querySelectorAll("#houseList .card").forEach(card=>{
+
+let text=card.innerText.toLowerCase()
+
+card.style.display=text.includes(filter)?"":"none"
+
+})
+
+})
+
+</script>
+
+</body>
+</html>
